@@ -1,0 +1,10 @@
+[
+  {"id": "linter", "name": "Линтер", "description": "Проверка кода: незакрытые блоки, опечатки, кавычки.", "url": "linter.js"},
+  {"id": "history", "name": "История версий", "description": "Снимки кода при запуске и возврат к старым версиям.", "url": "history.js"},
+  {"id": "templates", "name": "Шаблоны сайтов", "description": "Визитка, калькулятор, викторина и заметки.", "url": "templates.js"},
+  {"id": "stats", "name": "Статистика кода", "description": "Строки, символы, страницы, функции и кнопки в файле.", "url": "stats.js", "default": false},
+  {"id": "colors", "name": "Палитра цветов", "description": "Выбор цвета и вставка в код.", "url": "colors.js", "default": false},
+  {"id": "emoji", "name": "Эмодзи", "description": "Панель эмодзи для вставки в код.", "url": "emoji.js", "default": false},
+  {"id": "snippets", "name": "Быстрые заготовки", "description": "Кнопки быстрой вставки: меню, форма, карточка, счётчик, таймер.", "url": "snippets.js", "default": false},
+  {"id": "pomodoro", "name": "Помодоро-таймер", "description": "25 минут работы и 5 минут отдыха.", "url": "pomodoro.js", "default": false}
+]
